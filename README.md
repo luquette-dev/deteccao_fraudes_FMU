@@ -30,7 +30,3 @@ Sistema de Machine Learning capaz de identificar transações financeiras suspei
 - Random Forest com AUC > 0.85
 - Threshold ajustado para 0.4 priorizando Recall
 - Sem sinais de overfitting (diferença treino/teste < 5%)
-
-git add README.md
-git commit -m "docs: adiciona README do projeto"
-git push
